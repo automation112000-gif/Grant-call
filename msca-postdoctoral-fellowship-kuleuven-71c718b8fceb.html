@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MSCA Post-doctoral Fellowships at KU Leuven</title>
+<style>
+:root{
+  --paper:#efeae1; --paper-raised:#f7f3ea; --ink:#23201b; --ink-dim:#6b6559;
+  --line:#d9d2c3; --teal:#0f6e6a; --teal-deep:#0a4f4c; --teal-tint:#e2efec;
+  --flag:#b23a2e; --flag-tint:#f6e5e1; --gold:#a6741a; --gold-tint:#f1e6d0;
+  --chip-bg:#ffffff; --shadow: 0 1px 2px rgba(35,32,27,0.06), 0 6px 16px -8px rgba(35,32,27,0.15);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --paper:#17191a; --paper-raised:#1e2122; --ink:#ece6da; --ink-dim:#9a9285;
+    --line:#31352f; --teal:#54d6c7; --teal-deep:#8be9dd; --teal-tint:#16302c;
+    --flag:#e6796c; --flag-tint:#3a201c; --gold:#dcb15a; --gold-tint:#332a17;
+    --chip-bg:#22252a; --shadow: 0 1px 2px rgba(0,0,0,0.4), 0 8px 20px -10px rgba(0,0,0,0.6);
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#17191a; --paper-raised:#1e2122; --ink:#ece6da; --ink-dim:#9a9285;
+  --line:#31352f; --teal:#54d6c7; --teal-deep:#8be9dd; --teal-tint:#16302c;
+  --flag:#e6796c; --flag-tint:#3a201c; --gold:#dcb15a; --gold-tint:#332a17;
+  --chip-bg:#22252a; --shadow: 0 1px 2px rgba(0,0,0,0.4), 0 8px 20px -10px rgba(0,0,0,0.6);
+}
+:root[data-theme="light"]{
+  --paper:#efeae1; --paper-raised:#f7f3ea; --ink:#23201b; --ink-dim:#6b6559;
+  --line:#d9d2c3; --teal:#0f6e6a; --teal-deep:#0a4f4c; --teal-tint:#e2efec;
+  --flag:#b23a2e; --flag-tint:#f6e5e1; --gold:#a6741a; --gold-tint:#f1e6d0;
+  --chip-bg:#ffffff; --shadow: 0 1px 2px rgba(35,32,27,0.06), 0 6px 16px -8px rgba(35,32,27,0.15);
+}
+
+*{box-sizing:border-box;}
+body{
+  margin:0; background:var(--paper); color:var(--ink);
+  font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  line-height:1.5;
+}
+.wrap{ max-width:920px; margin:0 auto; padding:2.5rem 1.5rem 5rem; }
+
+.masthead{
+  display:flex; justify-content:space-between; align-items:flex-end; gap:1.5rem;
+  border-bottom:3px solid var(--ink); padding-bottom:1rem; margin-bottom:0.4rem; flex-wrap:wrap;
+}
+.masthead h1{
+  font-family:Cambria,Georgia,"Times New Roman",serif;
+  font-weight:700; font-size:2rem; letter-spacing:-0.01em; margin:0;
+  text-wrap:balance;
+}
+.masthead .meta{ text-align:right; font-size:0.78rem; color:var(--ink-dim); line-height:1.6; }
+.masthead .meta b{ color:var(--ink); font-weight:600; }
+.dateline{
+  font-size:0.72rem; text-transform:uppercase; letter-spacing:0.08em; color:var(--ink-dim);
+  margin:0.6rem 0 2rem; display:flex; gap:1.2rem; flex-wrap:wrap;
+}
+.dateline span{ white-space:nowrap; }
+.dateline b{ color:var(--ink); font-weight:700; font-variant-numeric:tabular-nums; }
+
+.card{
+  background:var(--paper-raised); border:1px solid var(--line); border-radius:12px;
+  padding:1.35rem 1.5rem; margin-bottom:1rem; box-shadow:var(--shadow);
+}
+.card-top{ display:flex; justify-content:space-between; gap:1rem; align-items:flex-start; flex-wrap:wrap; }
+.card-title{ font-family:Cambria,Georgia,serif; font-size:1.15rem; font-weight:700; margin:0 0 0.3rem; text-wrap:balance; }
+.card-focus{ font-size:0.92rem; color:var(--ink); opacity:0.9; max-width:60ch; margin:0 0 0.7rem;}
+
+.badge{
+  font-size:0.68rem; font-weight:700; text-transform:uppercase; letter-spacing:0.05em;
+  padding:0.28rem 0.55rem; border-radius:6px; white-space:nowrap; font-variant-numeric:tabular-nums;
+}
+.badge-deadline{ background:var(--flag-tint); color:var(--flag); }
+.badge-deadline.calm{ background:var(--gold-tint); color:var(--gold); }
+.badge-deadline.open{ background:var(--teal-tint); color:var(--teal-deep); }
+
+.facts{
+  display:grid; grid-template-columns:auto 1fr; gap:0.3rem 0.8rem; font-size:0.82rem;
+  margin:0.9rem 0 1rem; padding:0.85rem 1rem; background:var(--paper); border-radius:8px; border:1px solid var(--line);
+}
+.facts dt{ color:var(--ink-dim); font-weight:600; }
+.facts dd{ margin:0; }
+.facts a{ color:var(--teal-deep); text-decoration:none; border-bottom:1px solid currentColor; word-break:break-all; }
+
+.routed-label{ font-size:0.7rem; text-transform:uppercase; letter-spacing:0.06em; color:var(--ink-dim); margin:0.9rem 0 0.5rem; }
+.chips{ display:flex; flex-wrap:wrap; gap:0.5rem; }
+.chip{
+  display:flex; flex-direction:column; gap:0.05rem;
+  background:var(--chip-bg); border:1px solid var(--line); border-radius:8px;
+  padding:0.4rem 0.7rem; font-size:0.78rem; box-shadow:var(--shadow);
+}
+.chip a{ color:var(--ink); text-decoration:none; font-weight:600; }
+.chip a:hover{ color:var(--teal-deep); }
+.chip .why{ color:var(--ink-dim); font-size:0.71rem; }
+.chip.self{ border-color:var(--teal); }
+.chip.self a::after{ content:" (you)"; color:var(--teal-deep); font-weight:700; }
+
+.source{
+  margin-top:1rem; padding-top:0.75rem; border-top:1px dashed var(--line);
+  font-size:0.74rem; color:var(--ink-dim); display:flex; justify-content:space-between; gap:1rem; flex-wrap:wrap;
+}
+.source b{ color:var(--ink); }
+
+.crosscheck{
+  font-size:0.76rem; background:var(--gold-tint); color:var(--gold); border-radius:6px;
+  padding:0.5rem 0.75rem; margin-top:0.9rem; line-height:1.45;
+}
+.crosscheck b{ font-weight:700; }
+
+.footnote{ margin-top:2.5rem; font-size:0.74rem; color:var(--ink-dim); border-top:1px solid var(--line); padding-top:1rem; }
+
+@media (max-width:640px){
+  .masthead{ flex-direction:column; align-items:flex-start; }
+  .masthead .meta{ text-align:left; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="masthead">
+    <h1>MSCA Post-doctoral Fellowships at KU Leuven</h1>
+    <div class="meta">
+      <b>CoICT UDASA MEMBERS</b><br>
+      Dispatch for Dr Jacqueline Damas<br>
+      Sourced 22 July 2026
+    </div>
+  </div>
+  <div class="dateline">
+    <span>Shared by <b>Dr Jacqueline Damas</b></span>
+    <span>UDSM Directorate of Research and Publication — Research Fellowships Group 22</span>
+    <span>Sent <b>20 Jul 2026</b></span>
+  </div>
+
+  <div class="card">
+    <div class="card-top">
+      <div>
+        <p class="card-title">MSCA Post-doctoral Fellowships at KU Leuven</p>
+        <p class="card-focus">Focus: Enhancing career development of postdoctoral researchers through international mobility and research stays, in any scientific field</p>
+      </div>
+      <span class="badge badge-deadline calm">Deadline 9 Sep 2026</span>
+    </div>
+
+    <dl class="facts">
+      <dt>Deadline</dt><dd>9 September 2026</dd>
+      <dt>Indicative size</dt><dd>Salary allowance covering living, travel, and family costs, plus host institution research costs and overheads</dd>
+      <dt>Eligibility</dt><dd>Post-doctoral researchers and PhD holders of any nationality, conforming to specific international mobility requirements</dd>
+      <dt>Prep steps</dt><dd>Choose between the European or Global Fellowship track, find a KU Leuven supervisor, and access the institutional Master Class platform</dd>
+      <dt>Apply</dt><dd><a href="https://research.kuleuven.be/EU/f/extra/msca" target="_blank" rel="noopener">research.kuleuven.be/EU/f/extra/msca</a></dd>
+      <dt>Source doc</dt><dd>UDSM_DRP_Research Fellowships_Group 22_Q304_14072026.pdf (item 3 of 5)</dd>
+    </dl>
+
+    <p class="routed-label">Matched to</p>
+    <div class="chips">
+      <div class="chip self">
+        <a href="#">Dr Jacqueline Damas</a>
+        <span class="why">Open to any scientific field — Optical Fiber Communication, IoT, Embedded Electronics, RF Engineering and Remote Sensing all qualify; a PhD holder ("Dr") meets the eligibility bar</span>
+      </div>
+    </div>
+
+    <div class="crosscheck">
+      <b>Eligibility check:</b> Open field, PhD required (met). This is a mobility fellowship — MSCA's standard rule bars researchers who have lived in the host country (Belgium) for more than 12 of the last 36 months from the European track; the Global Fellowship track (research stay outside Europe, return phase at KU Leuven) may be the better fit depending on recent residence history. Worth confirming directly against the current MSCA mobility rule on the portal before applying.
+    </div>
+
+    <div class="source">
+      <span>Source: WhatsApp, CoICT UDASA MEMBERS group</span>
+      <span><b>Forwarded by</b> Dr Jacqueline Damas, 20 Jul 2026</span>
+    </div>
+  </div>
+
+  <p class="footnote">Generated by the grant-dispatch-board skill · one-person check for Dr Jacqueline Damas · last 7 days of CoICT UDASA MEMBERS scanned on 22 Jul 2026.</p>
+</div>
+</body>
+</html>
